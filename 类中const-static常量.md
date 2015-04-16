@@ -30,3 +30,9 @@ class中的专属常量：为了将常量的作用域(const)限制于class内，
     
     `int scores[NumTurns];        //这就没问题了`
 `};`
+
+`class test
+{
+private:
+    int a;
+}`
