@@ -1,11 +1,11 @@
 class中的专属常量：为了将常量的作用域(const)限制于class内，必须让它成为class的一个成员(member)；而为了确保此常量至多只有一份实体，必须让它成为一个static成员：
 
-`class GamePlayer`
-`{`
-`private:`
-    `static const int NumTurns = 5;       //常量声明式`
-    `int scores[NumTurns];                //使用该常量`
-`};`
+`class GamePlayer
+{
+private:
+    static const int NumTurns = 5;       //常量声明式
+    int scores[NumTurns];                //使用该常量
+};`
 
 然而此处是NumTurns的声明式，而非定义式。通常c++要求你对你所使用的任何东西提供一个定义式，但如果它是个class专属常量又是static，则需特殊处理。在类的实现文件中，提供定义式如下：
 
