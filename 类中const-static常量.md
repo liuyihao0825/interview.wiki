@@ -1,4 +1,4 @@
-# class中的专属常量：为了将常量的作用域(const)限制于class内，必须让它成为class的一个成员(member)；而为了确保此常量至多只有一份实体，必须让它成为一个static成员：
+class中的专属常量：为了将常量的作用域(const)限制于class内，必须让它成为class的一个成员(member)；而为了确保此常量至多只有一份实体，必须让它成为一个static成员：
 
     class GamePlayer
     {
